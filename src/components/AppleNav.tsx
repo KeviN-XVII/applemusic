@@ -2,9 +2,9 @@ import { Nav } from "react-bootstrap";
 const AppleNav = () => {
   return (
     <div
-      className="p-3 position-fixed text-white d-none d-lg-block"
+      className="p-3 text-white flex-grow-1 border-end border-secondary"
       style={{
-        width: "200px",
+        width: "250px",
         height: "100vh",
         backgroundColor: "#252526",
         left: 0,
